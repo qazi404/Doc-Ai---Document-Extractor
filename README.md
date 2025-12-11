@@ -1,19 +1,4 @@
 # OCR Document Processing API
-
-[![FastAPI](https://img.shields.io/badge/FastAPI-Backend-green)]()
-[![Python](https://img.shields.io/badge/Python-3.10+-blue)]() [![Doctr
-OCR](https://img.shields.io/badge/Doctr-OCR-orange)]()
-[![OpenAI](https://img.shields.io/badge/OpenAI-Extraction-blue)]()
-[![License](https://img.shields.io/badge/License-MIT-lightgrey)]()
-
-A fully automated OCR + AI-powered document extraction system.\
-It processes PDFs, images, and ZIP archives, extracts text using **Doctr
-OCR** with locally cached HuggingFace weights, and then uses **OpenAI
-GPT** to extract structured fields defined by the user.
-
-This project is ideal for digitizing invoices, financial documents,
-compliance files, or any document requiring automated field extraction.
-
 ## Table of Contents
 
 -   Overview
