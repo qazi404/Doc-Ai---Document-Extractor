@@ -127,6 +127,8 @@ fields = json.dumps(["Invoice Number","Beneficiary Name"])
 resp = requests.post("http://localhost:8000/extract", files=files, data={"fields": fields})
 print(resp.json())
 ```
+##Dashboard
+<img width="947" height="418" alt="image" src="https://github.com/user-attachments/assets/69de22df-7862-4640-b09d-37383d788578" />
 
 ## Output Files
 
